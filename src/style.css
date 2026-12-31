@@ -66,19 +66,6 @@ html,body{height:100%;overflow:hidden;background:var(--console);color:var(--ink)
 .progress{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.1)}
 .progress i{display:block;height:100%;background:var(--cue);width:0}
 
-/* ══ 제작 표기 ══════════════════════════════════════════
-   모든 화면 아래 가운데. 작고 옅게 — 보이되 걸리지 않는 정도다.
-   검은 화면(프롬프터 · 출력 창) 위에서는 더 옅게 둔다. 출연자가
-   읽는 화면이라 눈에 걸리면 안 된다. 눌러도 아무 일이 없어야 하므로
-   마우스를 통과시킨다. */
-.pb{text-align:center;font-size:11px;letter-spacing:.3px;
-    color:var(--muted);opacity:.6;user-select:none;pointer-events:none}
-.pb.over{position:absolute;left:0;right:0;bottom:8px;color:#fff;opacity:.16}
-/* 주행 중에는 감춘다 — 커서를 감추는 것과 같은 이유다. 출연자가 읽는 동안
-   화면에 남아 있는 것은 원고뿐이어야 한다. 멈추면 다시 보인다.
-   투명도가 아니라 아예 지운다 — 주행 중에는 그릴 거리를 하나라도 줄인다. */
-.stage.running ~ .pb{display:none}
-
 /* ══ 콘솔 ═══════════════════════════════════════════════ */
 #console{display:grid;grid-template-rows:auto 1fr;height:100%;padding:16px;gap:12px}
 .card{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:16px}

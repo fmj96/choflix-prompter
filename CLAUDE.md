@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| 현재 버전 | **v3.4.12 (Electron)** — 이 저장소 |
+| 현재 버전 | **v3.4.13 (Electron)** — 이 저장소 |
 | 이전 버전 | v2.7 (C# WPF) — 별도 보관, 참고용 |
 | 대상 OS | Windows 10 / 11 (주), macOS Apple Silicon (v3.4~) |
 
@@ -404,8 +404,8 @@ wine 의 바탕화면은 Mac 의 실제 바탕화면과 연결되어 있으니, 
 
 ### 문서
 
-- [x] 사용설명서 PDF — v3.4.12 기준 21쪽. `docs-src/manual.html` 이 원본, `docs/CHOFLIX_PROMPTER_Manual.pdf` 가 GitHub 공개본입니다
-- [x] 단축키 스티커 JPG(7×7cm, 600dpi) — v3.4.12 기준(`F8` 포함). `docs-src/sticker.html` 이 원본, `docs/CHOFLIX_PROMPTER_Shortcuts_7x7cm.jpg` 가 공개본입니다
+- [x] 사용설명서 PDF — v3.4.13 기준 21쪽. `docs-src/manual.html` 이 원본, `docs/CHOFLIX_PROMPTER_Manual.pdf` 가 GitHub 공개본입니다
+- [x] 단축키 스티커 JPG(7×7cm, 600dpi) — v3.4.13 기준(`F8` 포함). `docs-src/sticker.html` 이 원본, `docs/CHOFLIX_PROMPTER_Shortcuts_7x7cm.jpg` 가 공개본입니다
 - [x] GitHub 업로드 — 공개 저장소 · 릴리스 운영 중 (`GITHUB.md`)
 
 문서는 `npm run build:docs` 로 다시 만듭니다. 결과물은 저장소 바깥 `../문서/` 에 나오고,
@@ -433,6 +433,9 @@ v3.0.1 에서 v3.4.0 까지 설명서가 따라오지 못해 한꺼번에 고쳐
   사용자가 "잘 안 쓴다"고 확인해 준 사항입니다.
 - **비트맵 캐시 옵션** — WPF 시절 유물. 효과가 없었습니다.
 - **프레임 진단 표시 · 기록** — 이관 판단을 내리는 데 쓴 도구입니다. v3.0.1 에서 제거했습니다.
+- **화면의 제작 표기(`Powered by CHOFLIX AI LAB`)** — v3.4.11 에 넣었다가 v3.4.13 에서
+  **사용자 요청으로 다시 뺐습니다.** 출연자가 보는 화면에는 원고 외에 아무것도 두지
+  않겠다는 판단입니다. 다른 지시가 있기 전까지는 다시 넣지 마십시오.
 
 ---
 
